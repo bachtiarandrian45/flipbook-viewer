@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Flipbook Final — Hybrid PDF + TTS</title>
+
+<!-- Favicon perusahaan (embed langsung Base64 PNG) -->
+<link rel="icon" type="image/png" href="data:image/png;base64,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"/>
+
+<!-- PDF.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+<script>
+  pdfjsLib.GlobalWorkerOptions.workerSrc =
+    "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.worker.min.js";
+</script>
+
+<!-- StPageFlip (JS + CSS) -->
+<link rel="stylesheet" href="https://unpkg.com/stpageflip@2.0.7/dist/css/stpageflip.min.css"/>
+<script src="https://unpkg.com/stpageflip@2.0.7/dist/js/stpageflip.min.js"></script>
+
+<style>
+body{margin:0;font-family:sans-serif;background:#f5f5f5}
+#toolbar{padding:8px;background:#eee;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{padding:6px 10px;border:1px solid #ddd;border-radius:6px;background:#fff;cursor:pointer}
+#book-container{width:100%;height:80vh;margin:auto;box-shadow:0 4px 20px rgba(0,0,0,.2)}
+
+/*=== CUSTOM BACKGROUND START ===*/
+#book-container {
+  background: linear-gradient(to bottom, 
+    red 50%,   /* bagian atas merah */
+    white 50%  /* bagian bawah putih */
+  );
+}
+/*=== CUSTOM BACKGROUND END ===*/
+
+.text-layer{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:auto}
+.text-span{position:absolute;color:transparent;white-space:pre;cursor:text}
+.text-span.highlight{background:yellow;color:black}
+#search-results{max-height:150px;overflow:auto;background:#fff;margin:6px;padding:4px;border:1px solid #ddd}
+.result{padding:4px;cursor:pointer}
+.result:hover{background:#eee}
+</style>
+</head>
+<body>
+<div id="toolbar">
+  <button class="btn" id="first">⏮</button>
+  <button class="btn" id="prev">◀</button>
+  <span id="page-info"></span>
+  <button class="btn" id="next">▶</button>
+  <button class="btn" id="last">⏭</button>
+  <button class="btn" id="zoom-in">Zoom+</button>
+  <button class="btn" id="zoom-out">Zoom-</button>
+  <button class="btn" id="bookmark">🔖</button>
+  <button class="btn" id="download">⬇️</button>
+  <button class="btn" id="print">🖨</button>
+  <button class="btn" id="share">🔗</button>
+  <button class="btn" id="fullscreen">⛶</button>
+  <input id="search-box" type="search" placeholder="Search text"/>
+</div>
+<div style="padding:6px;display:flex;gap:6px;align-items:center;background:#f0f0f0">
+  <button class="btn" id="tts-play">▶ Play</button>
+  <button class="btn" id="tts-pause">⏸ Pause</button>
+  <button class="btn" id="tts-stop">⏹ Stop</button>
+  Volume <input id="tts-volume" type="range" min="0" max="1" step="0.05" value="1"/>
+</div>
+<div id="book-container"></div>
+<div id="search-results"></div>
+
+<script>
+const pdfUrl="sinergi.pdf"; // <-- ubah nama PDF di sini jika berbeda
+
+let pdfDoc=null, scale=1.0, pageFlip=null, pagesText=[];
+
+async function renderPageToDiv(num){
+  const page=await pdfDoc.getPage(num);
+  const viewport=page.getViewport({scale});
+  const div=document.createElement("div");
+  div.style.width=viewport.width+"px";
+  div.style.height=viewport.height+"px";
+  div.style.position="relative";
+
+  const canvas=document.createElement("canvas");
+  canvas.width=viewport.width; canvas.height=viewport.height;
+  div.appendChild(canvas);
+  await page.render({canvasContext:canvas.getContext("2d"),viewport}).promise;
+
+  const textContent=await page.getTextContent();
+  pagesText[num-1]=textContent.items.map(i=>i.str).join(" ");
+  const textDiv=document.createElement("div");
+  textDiv.className="text-layer";
+  textContent.items.forEach(item=>{
+    const span=document.createElement("span");
+    span.className="text-span";
+    span.textContent=item.str;
+    const tx=item.transform[4], ty=item.transform[5];
+    const x=tx*scale, y=(viewport.height-ty)*scale;
+    const fontSize=(item.height||10)*scale;
+    span.style.left=x+"px"; span.style.top=(y-fontSize)+"px";
+    span.style.fontSize=fontSize+"px";
+    textDiv.appendChild(span);
+  });
+  div.appendChild(textDiv);
+  return div;
+}
+
+async function buildBook(){
+  const pages=[];
+  for(let i=1;i<=pdfDoc.numPages;i++){
+    const div=await renderPageToDiv(i);
+    pages.push(div);
+  }
+  if(pageFlip){ pageFlip.destroy(); }
+  pageFlip=new St.PageFlip(document.getElementById("book-container"),{
+    width:600,height:800,showCover:false,drawShadow:true,flippingTime:800,autoSize:true
+  });
+  pageFlip.loadFromHTML(pages);
+  updateInfo();
+  pageFlip.on("flip",updateInfo);
+}
+
+function updateInfo(){
+  const ci=pageFlip.getCurrentPageIndex()+1;
+  document.getElementById("page-info").textContent=`Page ${ci}/${pdfDoc.numPages}`;
+}
+
+document.getElementById("first").onclick=()=>pageFlip.turnToPage(0);
+document.getElementById("last").onclick=()=>pageFlip.turnToPage(pdfDoc.numPages-1);
+document.getElementById("prev").onclick=()=>pageFlip.flipPrev();
+document.getElementById("next").onclick=()=>pageFlip.flipNext();
+document.getElementById("zoom-in").onclick=()=>{scale+=0.2;buildBook();}
+document.getElementById("zoom-out").onclick=()=>{scale=Math.max(0.4,scale-0.2);buildBook();}
+document.getElementById("bookmark").onclick=()=>{localStorage.setItem("flipBookmark",pageFlip.getCurrentPageIndex()+1);alert("Bookmarked");};
+document.getElementById("download").onclick=()=>{window.open(pdfUrl)};
+document.getElementById("print").onclick=()=>{let w=window.open(pdfUrl);setTimeout(()=>w.print(),500)};
+document.getElementById("share").onclick=()=>{navigator.clipboard.writeText(location.href);alert("Link copied");};
+document.getElementById("fullscreen").onclick=()=>{if(!document.fullscreenElement)document.documentElement.requestFullscreen();else document.exitFullscreen()};
+
+document.getElementById("search-box").addEventListener("keydown",async e=>{
+  if(e.key==="Enter"){ doSearch(e.target.value); }
+});
+async function doSearch(q){
+  q=q.toLowerCase(); if(!q)return;
+  const results=document.getElementById("search-results"); results.innerHTML="";
+  for(let i=0;i<pdfDoc.numPages;i++){
+    if(!pagesText[i]){const p=await pdfDoc.getPage(i+1);const t=await p.getTextContent();pagesText[i]=t.items.map(it=>it.str).join(" ");}
+    if(pagesText[i].toLowerCase().includes(q)){
+      const d=document.createElement("div"); d.className="result";
+      d.textContent="Page "+(i+1);
+      d.onclick=()=>{
+        pageFlip.turnToPage(i);
+        setTimeout(()=>{
+          document.querySelectorAll(".text-span").forEach(s=>{
+            if(s.textContent.toLowerCase().includes(q))s.classList.add("highlight");
+            else s.classList.remove("highlight");
+          });
+        },500);
+      };
+      results.appendChild(d);
+    }
+  }
+}
+
+const synth=window.speechSynthesis;
+let currentUtterance=null;
+document.getElementById("tts-play").onclick=()=>{
+  if(synth.speaking) synth.cancel();
+  const idx=pageFlip.getCurrentPageIndex();
+  let text=pagesText[idx]||"";
+  if(!text){alert("No text extracted");return;}
+  currentUtterance=new SpeechSynthesisUtterance(text);
+  currentUtterance.volume=+document.getElementById("tts-volume").value;
+  synth.speak(currentUtterance);
+};
+document.getElementById("tts-pause").onclick=()=>{if(synth.speaking) synth.pause();};
+document.getElementById("tts-stop").onclick=()=>{if(synth.speaking||synth.paused) synth.cancel();};
+
+pdfjsLib.getDocument(pdfUrl).promise.then(pdf=>{pdfDoc=pdf;buildBook();});
+</script>
+</body>
+</html>
